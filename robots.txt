@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fas4a.co.za/sitemap.xml
